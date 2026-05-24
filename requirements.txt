@@ -1,0 +1,62 @@
+#-- Web Framework-----------
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12
+
+# ---Data Validation----------
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+#-----LangChain Core-----------
+langchain==0.3.13
+langchain-core==0.3.29
+langchain-community==0.3.13
+
+#-------LangGraph----------------
+langgraph==0.2.60
+langgraph-checkpoint==2.0.8
+
+#-------Free LLM providers----------
+langchain-groq==0.2.3
+
+#-----Embeddings(free,local)---------
+sentence-transformers==3.3.1
+transformers
+
+#----vector store-----------------
+chromadb
+
+#-----short Term Memory---------
+redis==5.2.1
+
+#-----MCP------------------
+mcp==1.2.0
+
+#------HTTP Clients-------------
+httpx==0.28.1
+aiohttp==3.11.10
+
+#-------DVC-------------------
+dvc==3.56.0
+dvc-s3
+
+#--AWS-------------------------
+boto3==1.35.86
+botocore==1.35.86
+
+#-----Utilities-------------------------
+pyyaml==6.0.2
+python-jose[cryptography]==3.3.0
+passlib==1.7.4
+tenacity==9.0.0
+tiktoken==0.8.0
+
+#--------Dev & Testing---------------------------
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+httpx==0.28.1
+black==24.10.0
+ruff==0.8.4
+mypy==1.13.0
+pre-commit==4.0.1
